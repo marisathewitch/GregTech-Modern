@@ -6272,7 +6272,7 @@
     "gtceu.key.enable_night_vision": "Включить ночное зрение",
     "gtceu.key.modular_item_gui": "Настройка брони",
     "gtceu.multiblock.general.amp_volt": "%s §cA§a @ %s §r",
-    "gtceu.multiblock.general.amp_volt_eut": "%s §cА§a @ %s §r(%s EU/т)",
+    "gtceu.multiblock.general.amp_volt_eut": "%s §cA§a @ %s §r(%s EU/т)",
     "gtceu.multiblock.general.energy_consumption": "Потребление: %s",
     "gtceu.multiblock.general.energy_consumption_waiting": "Попытка потребления: %s",
     "gtceu.multiblock.general.energy_production": "Выработка: %s",
@@ -6308,7 +6308,7 @@
     "gui.gtceu.max_module_tier": "Макс. уровень модуля: %s",
     "gui.gtceu.module_slot.tiered": "Уровневый (%s)",
     "gui.gtceu.module_slot.universal": "Универсальный",
-    "gui.gtceu.module_slots": "Ячейки модулей:",
+    "gui.gtceu.module_slots": "Слоты модулей:",
     "item.gtceu.huge_pipe_casting_mold.tooltip": "§7Форма для отливки огромных труб",
     "item.gtceu.huge_pipe_extruder_mold.tooltip": "§7Форма экструдера для изготовления огромных труб",
     "item.gtceu.hydraulic_boots": "Гидравлические ботинки",
@@ -6435,5 +6435,9 @@
     "recipe_type.gtceu.distillery": "Дистилляция",
     "recipe_type.gtceu.dummy": "Заглушка",
     "recipe_type.gtceu.electric_blast_furnace": "Электрическая доменная плавка",
-    "recipe_type.gtceu.electric_furnace": "Электрическая плавка"
+    "recipe_type.gtceu.electric_furnace": "Электрическая плавка",
+    "gtceu.machine.data_access_hatch.missing_research": "Отсутствуют данные исследований!",
+    "gtceu.machine.wireless_charger.enter_range": "§aВы вошли в зону беспроводной зарядки",
+    "gtceu.machine.wireless_charger.left_range": "§cВы покинули зону беспроводной зарядки",
+    "gtceu.machine.wireless_charger.mode.standard": "Обычный режим зарядки: радиус действия - %s бл."
 }
